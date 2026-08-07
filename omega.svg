@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540" width="540" height="540">
+<defs><radialGradient id="s" cx="38%%" cy="34%%" r="72%%"><stop offset="0" stop-color="#c9b6e4"/><stop offset="0.55" stop-color="#8467A9"/><stop offset="1" stop-color="#2b2140"/></radialGradient></defs>
+<rect width="540" height="540" fill="#101010"/>
+<circle cx="270" cy="270" r="198" fill="none" stroke="#f0f010" stroke-width="2" opacity="0.50"/>
+<circle cx="270" cy="270" r="221" fill="none" stroke="#f0f010" stroke-width="2" opacity="0.36"/>
+<circle cx="270" cy="270" r="245" fill="none" stroke="#f0f010" stroke-width="2" opacity="0.22"/>
+<circle cx="270" cy="270" r="168" fill="url(#s)"/>
+<text x="270" y="260" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="176" fill="#f4f1ea" text-anchor="middle" dominant-baseline="middle">Ω</text>
+<text x="270" y="374" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="87" fill="#101010" text-anchor="middle" dominant-baseline="middle">1</text>
+</svg>

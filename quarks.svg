@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 972 486" width="972" height="486">
+<rect width="972" height="486" fill="#101010"/>
+<circle cx="162" cy="243" r="150" fill="none" stroke="#e04038" stroke-width="2" opacity="0.35"/>
+<circle cx="162" cy="185" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="186" cy="142" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="229" cy="109" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="199" cy="199" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="245" cy="181" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="300" cy="184" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="219" cy="233" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="266" cy="249" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="306" cy="286" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="212" cy="272" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="238" cy="314" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="244" cy="368" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="182" cy="298" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="174" cy="346" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="145" cy="392" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="142" cy="298" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="105" cy="330" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="53" cy="346" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="112" cy="272" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="62" cy="273" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="12" cy="252" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="105" cy="233" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="67" cy="202" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="42" cy="153" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="125" cy="199" r="7" fill="#e04038" opacity="0.55"/>
+<circle cx="115" cy="150" r="10" fill="#e04038" opacity="0.70"/>
+<circle cx="127" cy="97" r="13" fill="#e04038" opacity="0.85"/>
+<circle cx="162" cy="243" r="16" fill="#e04038"/>
+<text x="162" y="243" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" fill="#101010" text-anchor="middle" dominant-baseline="middle">R</text>
+<circle cx="486" cy="243" r="150" fill="none" stroke="#48d068" stroke-width="2" opacity="0.35"/>
+<circle cx="486" cy="185" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="510" cy="142" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="553" cy="109" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="523" cy="199" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="569" cy="181" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="624" cy="184" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="543" cy="233" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="590" cy="249" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="630" cy="286" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="536" cy="272" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="562" cy="314" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="568" cy="368" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="506" cy="298" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="498" cy="346" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="469" cy="392" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="466" cy="298" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="429" cy="330" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="377" cy="346" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="436" cy="272" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="386" cy="273" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="336" cy="252" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="429" cy="233" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="391" cy="202" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="366" cy="153" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="449" cy="199" r="7" fill="#48d068" opacity="0.55"/>
+<circle cx="439" cy="150" r="10" fill="#48d068" opacity="0.70"/>
+<circle cx="451" cy="97" r="13" fill="#48d068" opacity="0.85"/>
+<circle cx="486" cy="243" r="16" fill="#48d068"/>
+<text x="486" y="243" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" fill="#101010" text-anchor="middle" dominant-baseline="middle">G</text>
+<circle cx="810" cy="243" r="150" fill="none" stroke="#5080e8" stroke-width="2" opacity="0.35"/>
+<circle cx="810" cy="185" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="834" cy="142" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="877" cy="109" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="847" cy="199" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="893" cy="181" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="948" cy="184" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="867" cy="233" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="914" cy="249" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="954" cy="286" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="860" cy="272" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="886" cy="314" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="892" cy="368" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="830" cy="298" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="822" cy="346" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="793" cy="392" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="790" cy="298" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="753" cy="330" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="701" cy="346" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="760" cy="272" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="710" cy="273" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="660" cy="252" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="753" cy="233" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="715" cy="202" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="690" cy="153" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="773" cy="199" r="7" fill="#5080e8" opacity="0.55"/>
+<circle cx="763" cy="150" r="10" fill="#5080e8" opacity="0.70"/>
+<circle cx="775" cy="97" r="13" fill="#5080e8" opacity="0.85"/>
+<circle cx="810" cy="243" r="16" fill="#5080e8"/>
+<text x="810" y="243" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" fill="#101010" text-anchor="middle" dominant-baseline="middle">B</text>
+</svg>

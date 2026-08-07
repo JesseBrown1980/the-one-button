@@ -1,0 +1,5 @@
+*.md text eol=lf
+*.html text eol=lf
+*.svg text eol=lf
+*.sha256 text eol=lf
+.gitattributes text eol=lf
